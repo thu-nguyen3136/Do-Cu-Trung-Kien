@@ -155,8 +155,8 @@ export default function ThuMuaDoCuGiaDinhPage() {
                   </div>
                 </figure>
 
-                <section className="bg-brand-50 p-8 rounded-[2rem] border-2 border-brand-100 mt-10">
-                  <h2 className="!text-xl md:!text-2xl font-bold text-brand-700 uppercase mb-6 text-center">
+                <section className="bg-gray-50 p-8 rounded-[2rem] border-2 border-gray-200 mt-10">
+                  <h2 className="!text-xl md:!text-2xl font-bold text-gray-900 uppercase mb-6 text-center">
                     Quy Trình Thu Mua Chuyên Nghiệp - Không Ngại Mưa Nắng
                   </h2>
                   <div className="space-y-4 text-[17px]">

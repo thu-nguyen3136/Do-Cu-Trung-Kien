@@ -47,32 +47,34 @@ body {
 }
 
 /* Custom styles for all pages - Optimized spacing */
-h1,
-h2 {
-  color: #18631c;
-  /* New brand-600 */
-  padding: 0.5rem 0;
-  /* Reduced padding for tighter spacing */
-  font-weight: 700;
-  /* Bold for emphasis */
-  margin-bottom: 0.5rem;
-  /* Add bottom margin for separation */
-}
+@layer base {
+  h1,
+  h2 {
+    color: #18631c;
+    /* New brand-600 */
+    padding: 0.5rem 0;
+    /* Reduced padding for tighter spacing */
+    font-weight: 700;
+    /* Bold for emphasis */
+    margin-bottom: 0.5rem;
+    /* Add bottom margin for separation */
+  }
 
-h3 {
-  color: #18631c;
-}
+  h3 {
+    color: #18631c;
+  }
 
-h1 {
-  font-size: 2.25rem;
-  /* text-4xl equivalent */
-  line-height: 2.5rem;
-}
+  h1 {
+    font-size: 2.25rem;
+    /* text-4xl equivalent */
+    line-height: 2.5rem;
+  }
 
-h2 {
-  font-size: 1.875rem;
-  /* text-3xl equivalent */
-  line-height: 2.25rem;
+  h2 {
+    font-size: 1.875rem;
+    /* text-3xl equivalent */
+    line-height: 2.25rem;
+  }
 }
 
 /* Responsive adjustments */
