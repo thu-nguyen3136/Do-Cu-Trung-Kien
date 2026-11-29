@@ -144,8 +144,8 @@ export default function ThuMuaTuDongTuMatPage() {
                   </div>
                 </figure>
 
-                <section className="bg-brand-50 p-8 rounded-[2rem] border-2 border-brand-100">
-                  <h2 className="!text-xl md:!text-2xl font-bold text-brand-700 uppercase mb-6 text-center">
+                <section className="bg-gray-50 p-8 rounded-[2rem] border-2 border-gray-200">
+                  <h2 className="!text-xl md:!text-2xl font-bold text-gray-900 uppercase mb-6 text-center">
                     Tại sao nên thanh lý tủ cho Trung Kiên?
                   </h2>
                   <div className="grid grid-cols-1 gap-4">

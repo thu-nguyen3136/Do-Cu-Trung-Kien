@@ -413,96 +413,94 @@ export default function Home() {
           </div>
         </section>
 
-        {/* VÌ SAO CHỌN Trung Kiên */}
-        <section className="relative py-6 md:py-8 bg-[#0f0f10] !text-white overflow-hidden">
+        {/* VÌ SAO CHỌN TRUNG KIÊN - 2 CỘT THẲNG HÀNG */}
+        <section className="relative py-10 md:py-12 bg-[#0f0f10] !text-white overflow-hidden">
+          {/* Glow nền nhẹ */}
+          <div className="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 w-[520px] h-[280px] bg-[#18631c]/20 blur-[130px] rounded-full" />
 
-          {/* Glow */}
-          <div className="absolute top-[-200px] left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#18631c]/20 blur-[150px] rounded-full"></div>
-          <div className="absolute bottom-[-100px] right-[-100px] w-[400px] h-[400px] bg-[#18631c]/20 blur-[120px] rounded-full"></div>
-
-          <div className="max-w-[1400px] mx-auto px-5 md:px-10 relative z-10">
-
+          <div className="max-w-[1200px] mx-auto px-5 md:px-8 relative z-10">
             {/* TITLE */}
-            <div className="text-center mb-10">
-              <h2 className="text-3xl md:text-5xl font-bold tracking-tight !text-white">
-                Vì sao khách hàng chọn
-                <span className="!text-white"> Trung Kiên?</span>
+            <div className="text-center mb-8">
+              <h2 className="text-2xl md:text-4xl font-bold tracking-tight !text-white">
+                Vì sao khách hàng chọn <span className="text-[#4caf50]">Trung Kiên?</span>
               </h2>
-              <p className="text-white-400 mt-4 text-lg">
+              <p className="text-gray-300 mt-2 text-sm md:text-base">
                 Không chỉ là thu mua – chúng tôi mang lại giá trị thật
               </p>
             </div>
 
-            {/* TIMELINE */}
-            <div className="relative">
-
-              {/* LINE GIỮA */}
-              <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-[#18631c] via-[#18631c]/50 to-transparent"></div>
-
+            {/* 2 CỘT THẲNG HÀNG (2x2) */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
               {[
                 {
                   title: "Giá cao hơn thị trường",
-                  desc: "Cam kết thu mua cao hơn 20-30%, không ép giá, thanh toán ngay.",
-                  icon: "💰"
+                  desc: "Cam kết thu mua cao hơn 20–30%, không ép giá, thanh toán ngay.",
+                  icon: (
+                    <svg className="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <line x1="12" y1="1" x2="12" y2="23" />
+                      <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                    </svg>
+                  ),
                 },
                 {
                   title: "Có mặt chỉ sau 30 phút",
-                  desc: "Đội ngũ di chuyển nhanh, khảo sát và chốt giá ngay.",
-                  icon: "⚡"
+                  desc: "Đội ngũ di chuyển nhanh, khảo sát và chốt giá ngay tại chỗ.",
+                  icon: (
+                    <svg className="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                    </svg>
+                  ),
                 },
                 {
-                  title: "Trọn gói từ A-Z",
-                  desc: "Miễn phí tháo dỡ, vận chuyển, dọn dẹp.",
-                  icon: "🚛"
+                  title: "Trọn gói từ A–Z",
+                  desc: "Miễn phí tháo dỡ, bốc xếp, xe tải vận chuyển và dọn dẹp.",
+                  icon: (
+                    <svg className="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="1" y="3" width="15" height="13" rx="2" />
+                      <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                      <circle cx="5.5" cy="18.5" r="2.5" />
+                      <circle cx="18.5" cy="18.5" r="2.5" />
+                    </svg>
+                  ),
                 },
                 {
                   title: "Uy tín lâu năm",
-                  desc: "Hơn 10.000 khách hàng tin tưởng, hoạt động 24/7.",
-                  icon: "🏆"
-                }
+                  desc: "Hơn 10.000 khách hàng tin tưởng, phục vụ liên tục 24/7.",
+                  icon: (
+                    <svg className="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                      <polyline points="9 12 11 14 15 10" />
+                    </svg>
+                  ),
+                },
               ].map((item, i) => (
                 <div
                   key={i}
-                  className={`relative flex flex-col md:flex-row items-center md:items-start mb-14 ${i % 2 === 0 ? "md:justify-start" : "md:justify-end"
-                    }`}
+                  className="group flex items-center gap-4 bg-[#1a1a1c]/60 border border-white/10 hover:border-[#4caf50]/50 hover:bg-[#1a1a1c]/90 backdrop-blur-md rounded-2xl p-4 md:p-5 transition-all duration-300 hover:-translate-y-0.5"
                 >
-
-                  {/* Vòng tròn timeline */}
-                  <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 top-6 w-4 h-4 rounded-full bg-[#4caf50] border-4 border-[#0f0f10] z-10 shadow-[0_0_10px_rgba(255,61,68,0.8)]"></div>
-
-                  {/* BLOCK */}
-                  <div className="w-full md:w-[45%]">
-
-                    <div className="bg-[#1a1a1c]/50 border border-white/5 backdrop-blur-md rounded-3xl p-6 md:p-8 hover:border-[#18631c]/50 hover:bg-[#1a1a1c]/80 transition-all duration-500 group shadow-lg hover:-translate-y-1">
-
-                      <div className="flex items-center gap-5 mb-4">
-                        <div className="flex-shrink-0 w-14 h-14 bg-gradient-to-br from-[#18631c] to-[#5c0909] rounded-2xl flex items-center justify-center text-2xl shadow-[0_5px_15px_rgba(136,13,17,0.4)] group-hover:scale-110 transition-transform duration-300 border border-[#4caf50]/20">
-                          {item.icon}
-                        </div>
-
-                        <h3 className="text-xl md:text-2xl font-bold !text-white transition-colors duration-300 tracking-wide">
-                          {item.title}
-                        </h3>
-                      </div>
-
-                      <p className="text-white-400 text-[15px] leading-relaxed group-hover:text-gray-300 transition-colors">
-                        {item.desc}
-                      </p>
-
-                    </div>
-
+                  {/* Icon tròn/bo mềm bên trái */}
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-gradient-to-br from-[#18631c] to-[#2e7d32] border border-[#4caf50]/30 flex items-center justify-center shadow-[0_4px_14px_rgba(24,99,28,0.4)] group-hover:scale-105 transition-transform">
+                    {item.icon}
                   </div>
 
+                  {/* Nội dung nằm ngang bên phải */}
+                  <div className="min-w-0">
+                    <h3 className="text-lg md:text-xl font-bold !text-white leading-snug">
+                      {item.title}
+                    </h3>
+                    <p className="text-gray-300 text-sm md:text-[15px] mt-1 leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
                 </div>
               ))}
-
             </div>
 
             {/* CTA */}
-            <div className="text-center mt-10">
+            <div className="text-center mt-8">
               <a
                 href="tel:0398771444"
-                className="inline-flex items-center gap-3 bg-gradient-to-r from-[#18631c] to-[#2e7d32] hover:from-[#2e7d32] hover:to-[#5c0909] px-10 py-5 rounded-2xl font-bold text-lg text-white shadow-[0_10px_20px_rgba(136,13,17,0.3)] transition-all hover:scale-105 border border-[#4caf50]/20"
+                className="inline-flex items-center gap-2.5 bg-gradient-to-r from-[#18631c] to-[#2e7d32] hover:from-[#2e7d32] hover:to-[#18631c] px-8 py-3.5 rounded-full font-bold text-base md:text-lg text-white shadow-[0_8px_20px_rgba(24,99,28,0.35)] border border-[#4caf50]/30 transition-all hover:scale-105"
               >
                 <svg className="w-5 h-5 fill-current" viewBox="0 0 24 24">
                   <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
@@ -510,7 +508,6 @@ export default function Home() {
                 GỌI NGAY: 0398.771.444
               </a>
             </div>
-
           </div>
         </section>
 
