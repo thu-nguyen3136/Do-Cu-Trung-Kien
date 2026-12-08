@@ -3,10 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 
-const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/';
+const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2';
 const pageTitle = 'Thanh Lý Nhà Hàng Tại Quận 2 – Thu Mua Bếp BBQ, Bàn Ghế Sân Vườn Villa Trọn Gói';
 const pageDescription = 'Chuyên thu mua thanh lý nhà hàng tại Quận 2 (Thảo Điền, An Phú, Sala). Định giá cao bàn ghế ngoài trời, bếp BBQ, lò pizza, quầy bar craft beer, kho lạnh. Tháo dỡ chuyên nghiệp, an toàn.';
 const pageImage = '/nha-hang/thu-mua-nha-hang-tron-goi.jpg';
@@ -23,7 +24,7 @@ const schemaData = {
     },
     {
       "@type": "Service",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/#service",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2#service",
       "name": "Dịch vụ thanh lý nhà hàng tại Quận 2",
       "serviceType": "Thu mua thanh lý nhà hàng sân vườn villa trọn gói",
       "description": "Dịch vụ thu mua bàn ghế ngoài trời, bếp nướng BBQ, lò nướng pizza, quầy craft beer, kho đông lạnh mini tại khu Thảo Điền, An Phú, Thủ Thiêm Quận 2.",
@@ -61,28 +62,28 @@ const schemaData = {
           "availableLanguage": "Vietnamese"
         }
       },
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/"
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2"
     },
     {
       "@type": "WebPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/#webpage",
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2#webpage",
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2",
       "name": "Thanh Lý Nhà Hàng Tại Quận 2 – Thu Mua Bếp BBQ, Bàn Ghế Sân Vườn Villa Trọn Gói",
       "description": "Chuyên thu mua thanh lý nhà hàng tại Quận 2 (Thảo Điền, An Phú, Sala). Định giá cao bàn ghế ngoài trời, bếp BBQ, lò pizza, quầy bar craft beer, kho lạnh. Tháo dỡ chuyên nghiệp, an toàn.",
       "inLanguage": "vi-VN",
       "mainEntity": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/#service"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2#service"
       },
       "publisher": {
         "@id": "https://thumuadocutrungkien.com/#organization"
       },
       "breadcrumb": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/#breadcrumb"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/#breadcrumb",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -100,13 +101,13 @@ const schemaData = {
           "@type": "ListItem",
           "position": 3,
           "name": "Thanh lý nhà hàng tại Quận 2",
-          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/"
+          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2/#faq",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-2#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -581,6 +582,8 @@ export default function ThanhLyNhaHangTaiQuan2Page() {
                     </li>
                   ))}
                 </ul>
+
+                <DistrictLinks type="nha-hang" current="2" />
 
                 {/* H2: Câu hỏi thường gặp (FAQ) */}
                 <h2 className="!text-2xl font-bold text-gray-900 border-l-4 border-brand-600 pl-4">

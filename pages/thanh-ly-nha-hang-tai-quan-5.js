@@ -3,10 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 
-const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/';
+const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5';
 const pageTitle = 'Thanh Lý Nhà Hàng Tại Quận 5 – Thu Mua Lò Quay Vịt, Dimsum, Bàn Mâm Xoay Giá Cao';
 const pageDescription = 'Chuyên thu mua thanh lý nhà hàng tại Quận 5 (khu Chợ Lớn, An Đông). Định giá cao bàn tiệc mâm xoay, lò quay vịt Bắc Kinh, bếp chảo gang quạt thổi, bể hải sản, tủ hấp dimsum trọn gói.';
 const pageImage = '/nha-hang/thanh-ly-nha-hang-tron-goi-12.jpg';
@@ -23,7 +24,7 @@ const schemaData = {
     },
     {
       "@type": "Service",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/#service",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5#service",
       "name": "Dịch vụ thanh lý nhà hàng tại Quận 5",
       "serviceType": "Thu mua thanh lý nhà hàng ẩm thực Hoa Chợ Lớn trọn gói",
       "description": "Dịch vụ thu mua bàn tiệc tròn mâm xoay, lò quay vịt than inox, tủ hấp dimsum, bếp xào chảo chảo gang quạt thổi, bể cá hải sản tại Quận 5, TP.HCM.",
@@ -61,28 +62,28 @@ const schemaData = {
           "availableLanguage": "Vietnamese"
         }
       },
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/"
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5"
     },
     {
       "@type": "WebPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/#webpage",
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5#webpage",
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5",
       "name": "Thanh Lý Nhà Hàng Tại Quận 5 – Thu Mua Lò Quay Vịt, Dimsum, Bàn Mâm Xoay Giá Cao",
       "description": "Chuyên thu mua thanh lý nhà hàng tại Quận 5 (khu Chợ Lớn, An Đông). Định giá cao bàn tiệc mâm xoay, lò quay vịt Bắc Kinh, bếp chảo gang quạt thổi, bể hải sản, tủ hấp dimsum trọn gói.",
       "inLanguage": "vi-VN",
       "mainEntity": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/#service"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5#service"
       },
       "publisher": {
         "@id": "https://thumuadocutrungkien.com/#organization"
       },
       "breadcrumb": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/#breadcrumb"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/#breadcrumb",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -100,13 +101,13 @@ const schemaData = {
           "@type": "ListItem",
           "position": 3,
           "name": "Thanh lý nhà hàng tại Quận 5",
-          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/"
+          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5/#faq",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-5#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -581,6 +582,8 @@ export default function ThanhLyNhaHangTaiQuan5Page() {
                     </li>
                   ))}
                 </ul>
+
+                <DistrictLinks type="nha-hang" current="5" />
 
                 {/* H2: Câu hỏi thường gặp (FAQ) */}
                 <h2 className="!text-2xl font-bold text-gray-900 border-l-4 border-brand-600 pl-4">

@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import { BreadcrumbSchema, ServiceSchema, FAQSchema } from '../components/SchemaMarkup';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 import PhoneIcon from '../components/PhoneIcon';
@@ -145,6 +146,8 @@ export default function ThanhLyQuanAnPage() {
                   subtitle="Giá thu mua có thể thay đổi tùy tình trạng thiết bị và số lượng. Trung Kiên cam kết định giá công khai, không ép giá!"
                   items={priceItems}
                 />
+
+                <DistrictLinks type="quan-an" />
 
                 <FAQAccordion
                   title="Câu Hỏi Thường Gặp Khi Thanh Lý Quán Ăn"

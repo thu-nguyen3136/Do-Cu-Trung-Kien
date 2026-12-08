@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import { BreadcrumbSchema, ServiceSchema, FAQSchema } from '../components/SchemaMarkup';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 import PhoneIcon from '../components/PhoneIcon';
@@ -225,6 +226,8 @@ export default function ThanhLyNhaHangPage() {
                   subtitle="Giá thu mua thực tế tùy thuộc vào hãng sản xuất, chất liệu inox và độ mới của sản phẩm. Gọi ngay để được định giá tận nơi miễn phí!"
                   items={priceItems}
                 />
+
+                <DistrictLinks type="nha-hang" />
 
                 <FAQAccordion
                   title="Giải Đáp Thắc Mắc Khi Thanh Lý Nhà Hàng"

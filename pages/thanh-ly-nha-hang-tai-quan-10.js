@@ -3,10 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 
-const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/';
+const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10';
 const pageTitle = 'Thanh Lý Nhà Hàng Tại Quận 10 – Thu Mua Buffet Lẩu Nướng Không Khói Giá Cao';
 const pageDescription = 'Chuyên thu mua thanh lý nhà hàng tại Quận 10 (Sư Vạn Hạnh, Tô Hiến Thành, Bắc Hải). Định giá cao bàn nướng không khói, ống hút khói thả trần, quầy line buffet, máy thái thịt trọn gói.';
 const pageImage = '/nha-hang/thanh-ly-nha-hang-tron-goi-17.jpg';
@@ -23,7 +24,7 @@ const schemaData = {
     },
     {
       "@type": "Service",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/#service",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10#service",
       "name": "Dịch vụ thanh lý nhà hàng tại Quận 10",
       "serviceType": "Thu mua thanh lý nhà hàng lẩu nướng buffet không khói trọn gói",
       "description": "Dịch vụ thu mua bàn lẩu nướng âm bàn, đường ống quạt hút khói ly tâm, quầy line buffet, tủ đông mặt kính, máy thái thịt tại Quận 10, TP.HCM.",
@@ -61,28 +62,28 @@ const schemaData = {
           "availableLanguage": "Vietnamese"
         }
       },
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/"
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10"
     },
     {
       "@type": "WebPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/#webpage",
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10#webpage",
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10",
       "name": "Thanh Lý Nhà Hàng Tại Quận 10 – Thu Mua Buffet Lẩu Nướng Không Khói Giá Cao",
       "description": "Chuyên thu mua thanh lý nhà hàng tại Quận 10 (Sư Vạn Hạnh, Tô Hiến Thành, Bắc Hải). Định giá cao bàn nướng không khói, ống hút khói thả trần, quầy line buffet, máy thái thịt trọn gói.",
       "inLanguage": "vi-VN",
       "mainEntity": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/#service"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10#service"
       },
       "publisher": {
         "@id": "https://thumuadocutrungkien.com/#organization"
       },
       "breadcrumb": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/#breadcrumb"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/#breadcrumb",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -100,13 +101,13 @@ const schemaData = {
           "@type": "ListItem",
           "position": 3,
           "name": "Thanh lý nhà hàng tại Quận 10",
-          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/"
+          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10/#faq",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-10#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -582,6 +583,8 @@ export default function ThanhLyNhaHangTaiQuan10Page() {
                     </li>
                   ))}
                 </ul>
+
+                <DistrictLinks type="nha-hang" current="10" />
 
                 {/* H2: Câu hỏi thường gặp (FAQ) */}
                 <h2 className="!text-2xl font-bold text-gray-900 border-l-4 border-brand-600 pl-4">
