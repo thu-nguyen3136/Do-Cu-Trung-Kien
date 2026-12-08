@@ -3,10 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 
-const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/';
+const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10';
 const pageTitle = 'Thanh Lý Quán Ăn Tại Quận 10 Giá Cao – Thu Mua Tận Nơi';
 const pageDescription = 'Trung Kiên nhận thanh lý quán ăn tại Quận 10, thu mua bàn ghế, thiết bị bếp, đồ inox, tủ đông tủ mát, xe cơm xe phở trọn gói giá cao. Khảo sát tận nơi, tháo dỡ và vận chuyển nhanh.';
 const pageImage = '/quan-an/thanh-ly-quan-an-tphcm-tron-goi.jpg';
@@ -23,7 +24,7 @@ const schemaData = {
     },
     {
       "@type": "Service",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/#service",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10#service",
       "name": "Dịch vụ thanh lý quán ăn tại Quận 10",
       "serviceType": "Thu mua và thanh lý quán ăn trọn gói",
       "description": "Dịch vụ thu mua bàn ghế, thiết bị bếp công nghiệp, đồ inox, tủ đông, tủ mát, xe cơm xe phở, nội thất và dụng cụ quán ăn tại Quận 10, TP.HCM.",
@@ -61,28 +62,28 @@ const schemaData = {
           "availableLanguage": "Vietnamese"
         }
       },
-      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/"
+      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10"
     },
     {
       "@type": "WebPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/#webpage",
-      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10#webpage",
+      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10",
       "name": "Thanh Lý Quán Ăn Tại Quận 10 – Thu Mua Trọn Gói Tận Nơi",
       "description": "Trung Kiên nhận thanh lý quán ăn tại Quận 10, thu mua bàn ghế, thiết bị bếp, đồ inox, tủ đông tủ mát, xe cơm xe phở. Khảo sát tận nơi, tháo dỡ và vận chuyển nhanh.",
       "inLanguage": "vi-VN",
       "mainEntity": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/#service"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10#service"
       },
       "publisher": {
         "@id": "https://thumuadocutrungkien.com/#organization"
       },
       "breadcrumb": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/#breadcrumb"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/#breadcrumb",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -100,13 +101,13 @@ const schemaData = {
           "@type": "ListItem",
           "position": 3,
           "name": "Thanh lý quán ăn tại Quận 10",
-          "item": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/"
+          "item": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10/#faq",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-10#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -885,6 +886,8 @@ export default function ThanhLyQuanAnTaiQuan10Page() {
                     Liên hệ để trao đổi nhu cầu thanh lý và nhận tư vấn theo danh sách tài sản thực tế tại Quận 10!
                   </div>
                 </section>
+
+                <DistrictLinks type="quan-an" current="10" />
 
                 {/* H2: Câu hỏi thường gặp về thanh lý quán ăn tại Quận 10 */}
                 <FAQAccordion

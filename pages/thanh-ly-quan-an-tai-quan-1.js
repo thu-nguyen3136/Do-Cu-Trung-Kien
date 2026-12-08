@@ -3,10 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 
-const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/';
+const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1';
 const pageTitle = 'Thanh Lý Quán Ăn Tại Quận 1 Giá Cao – Thu Mua Trọn Gói';
 const pageDescription = 'Trung Kiên nhận thanh lý quán ăn tại Quận 1, thu mua bàn ghế, thiết bị bếp, đồ inox, tủ đông tủ mát. Khảo sát tận nơi, tháo dỡ và vận chuyển nhanh.';
 const pageImage = '/quan-an/thanh-ly-quan-an-tron-goi.jpg';
@@ -23,7 +24,7 @@ const schemaData = {
     },
     {
       "@type": "Service",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/#service",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1#service",
       "name": "Dịch vụ thanh lý quán ăn tại Quận 1",
       "serviceType": "Thu mua và thanh lý quán ăn trọn gói",
       "description": "Dịch vụ thu mua bàn ghế, thiết bị bếp công nghiệp, đồ inox, tủ đông, tủ mát, nội thất và dụng cụ quán ăn tại Quận 1, TP.HCM.",
@@ -61,28 +62,28 @@ const schemaData = {
           "availableLanguage": "Vietnamese"
         }
       },
-      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/"
+      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1"
     },
     {
       "@type": "WebPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/#webpage",
-      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1#webpage",
+      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1",
       "name": "Thanh Lý Quán Ăn Tại Quận 1 – Thu Mua Trọn Gói",
       "description": "Trung Kiên nhận thanh lý quán ăn tại Quận 1, thu mua bàn ghế, thiết bị bếp, đồ inox, tủ đông tủ mát. Khảo sát tận nơi, tháo dỡ và vận chuyển.",
       "inLanguage": "vi-VN",
       "mainEntity": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/#service"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1#service"
       },
       "publisher": {
         "@id": "https://thumuadocutrungkien.com/#organization"
       },
       "breadcrumb": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/#breadcrumb"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/#breadcrumb",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -100,13 +101,13 @@ const schemaData = {
           "@type": "ListItem",
           "position": 3,
           "name": "Thanh lý quán ăn tại Quận 1",
-          "item": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/"
+          "item": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1/#faq",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-1#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -358,10 +359,10 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                   {[
                     'Thanh lý quán ăn khi ngừng hoạt động, đóng cửa kinh doanh.',
                     'Thu mua đồ dùng quán ăn khi chủ quán trả mặt bằng.',
-                    <>Thanh lý nhà hàng khi chuyển địa điểm hoặc thay đổi mô hình. Quý khách cũng có thể tham khảo gói <Link href="/thanh-ly-nha-hang" className="text-brand-600 font-semibold hover:underline">Thanh lý nhà hàng trọn gói</Link> cho các cơ sở quy mô lớn.</>,
+                    <>Thanh lý quán khi chuyển địa điểm hoặc thay đổi mô hình kinh doanh. Nếu quý khách kinh doanh nhà hàng quy mô lớn, xem thêm trang <Link href="/thanh-ly-nha-hang-tai-quan-1" className="text-brand-600 font-semibold hover:underline">thanh lý nhà hàng tại Quận 1</Link>.</>,
                     'Thu mua bàn ghế, thiết bị bếp khi nâng cấp cơ sở kinh doanh.',
                     'Thanh lý quán cơm, quán phở, quán nhậu, quán ăn gia đình.',
-                    'Thu mua thiết bị nhà hàng, bếp công nghiệp đã qua sử dụng.',
+                    'Thu mua thiết bị bếp quán ăn, bếp công nghiệp đã qua sử dụng.',
                     'Thanh lý nội thất và dụng cụ ăn uống số lượng lớn.'
                   ].map((item, idx) => (
                     <li key={idx} className="flex items-start gap-3 bg-gray-50/80 hover:bg-brand-50/50 p-3.5 rounded-xl border border-gray-100 hover:border-brand-200 transition-colors">
@@ -386,7 +387,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                 {/* H3: 1. Thu Mua Bàn Ghế Quán Ăn Cũ */}
                 <h3 className="!text-xl font-bold text-gray-900">1. Thu Mua Bàn Ghế Quán Ăn Cũ</h3>
                 <p>
-                  Bàn ghế là nhóm tài sản chiếm số lượng lớn trong các quán ăn, nhà hàng. Trung Kiên nhận thu mua nhiều loại bàn ghế đã qua sử dụng, bao gồm:
+                  Bàn ghế là nhóm tài sản chiếm số lượng lớn trong các quán ăn, quán cơm, quán nhậu. Trung Kiên nhận thu mua nhiều loại bàn ghế đã qua sử dụng, bao gồm:
                 </p>
 
                 {/* LIST 2: BÀN GHẾ VỚI ICON */}
@@ -396,7 +397,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                     'Bàn ghế inox, bàn ăn chân sắt.',
                     'Bàn ghế nhựa, ghế nhựa đúc, ghế xếp.',
                     'Ghế sắt, ghế bar, ghế quầy cao.',
-                    'Bàn ăn nhà hàng, bàn dài, bàn tròn.',
+                    'Bàn ăn quán cơm, bàn dài, bàn tròn.',
                     'Bàn ghế quán nhậu, quán cơm, quán phở.',
                     'Sofa, ghế băng và nội thất khu vực tiếp khách.'
                   ].map((item, idx) => (
@@ -416,7 +417,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                   <div className="relative w-full aspect-video md:aspect-[16/9] overflow-hidden rounded-xl shadow border border-gray-100">
                     <Image
                       src="/quan-an/thanh-ly-quan-an-2.jpg"
-                      alt="Thu mua bàn ghế quán ăn nhà hàng quán nhậu cũ tại Quận 1"
+                      alt="Thu mua bàn ghế quán ăn, quán nhậu cũ tại Quận 1"
                       fill
                       sizes="(max-width: 768px) 100vw, 75vw"
                       className="object-cover"
@@ -523,7 +524,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                 {/* H3: 4. Thu Mua Đồ Inox Và Thiết Bị Nhà Bếp */}
                 <h3 className="!text-xl font-bold text-gray-900">4. Thu Mua Đồ Inox Và Thiết Bị Nhà Bếp</h3>
                 <p>
-                  Đồ inox thường có số lượng lớn trong các quán ăn và nhà hàng. Với dịch vụ chuyên môn về <Link href="/thu-mua-do-inox-cu" className="text-brand-600 font-semibold hover:underline">Thu mua đồ inox cũ</Link>, chúng tôi nhận thu mua:
+                  Đồ inox thường có số lượng lớn trong các quán ăn, quán cơm và bếp ăn. Với dịch vụ chuyên môn về <Link href="/thu-mua-do-inox-cu" className="text-brand-600 font-semibold hover:underline">Thu mua đồ inox cũ</Link>, chúng tôi nhận thu mua:
                 </p>
 
                 {/* LIST 5: ĐỒ INOX VỚI ICON */}
@@ -616,9 +617,9 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                   Khách hàng có thể thanh lý riêng từng nhóm hoặc gộp chung với các thiết bị khác trong quán để nhận báo giá tổng hợp tốt nhất.
                 </p>
 
-                {/* H2: Nhận Thanh Lý Trọn Gói Các Loại Hình Quán Ăn, Nhà Hàng */}
+                {/* H2: Nhận Thanh Lý Trọn Gói Các Loại Hình Quán Ăn */}
                 <h2 className="!text-2xl font-bold text-gray-900 border-l-4 border-brand-600 pl-4">
-                  Nhận Thanh Lý Trọn Gói Các Loại Hình Quán Ăn, Nhà Hàng
+                  Nhận Thanh Lý Trọn Gói Các Loại Hình Quán Ăn Tại Quận 1
                 </h2>
                 <p>
                   Không chỉ nhận thu mua từng thiết bị, Đồ Cũ Trung Kiên còn hỗ trợ thanh lý toàn bộ tài sản của nhiều mô hình kinh doanh ăn uống. Dù bạn kinh doanh quán ăn nhỏ hay cần <Link href="/thanh-ly-quan-nhau" className="text-brand-600 font-semibold hover:underline">Thanh lý quán nhậu</Link>, quán lẩu nướng với lượng thiết bị cồng kềnh, chúng tôi đều có giải pháp xử lý trọn gói:
@@ -653,7 +654,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                   Khu Vực Nhận Thu Mua Quán Ăn Tại Quận 1
                 </h2>
                 <p>
-                  Đồ Cũ Trung Kiên nhận yêu cầu thanh lý quán ăn và thu mua đồ dùng nhà hàng tại khu vực Quận 1 cũ, TP.HCM.
+                  Đồ Cũ Trung Kiên nhận yêu cầu thanh lý quán ăn và thu mua đồ dùng quán ăn tại khu vực Quận 1 cũ, TP.HCM.
                 </p>
                 <p>Các khu vực phục vụ bao gồm:</p>
 
@@ -664,7 +665,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                       Phường Sài Gòn
                     </h3>
                     <p className="text-gray-700 text-base leading-relaxed m-0">
-                      Hỗ trợ thu mua quán ăn, nhà hàng, thiết bị kinh doanh tại khu vực Bến Nghé cũ và những khu vực liên quan thuộc phường Sài Gòn hiện nay.
+                      Hỗ trợ thu mua quán ăn, quán cơm, thiết bị kinh doanh tại khu vực Bến Nghé cũ và những khu vực liên quan thuộc phường Sài Gòn hiện nay.
                     </p>
                   </div>
                   <div className="border border-gray-200 rounded-xl p-5 bg-white shadow-sm hover:border-brand-500 transition-colors">
@@ -673,7 +674,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                       Phường Tân Định
                     </h3>
                     <p className="text-gray-700 text-base leading-relaxed m-0">
-                      Nhận thanh lý bàn ghế, đồ dùng quán ăn, thiết bị bếp và nội thất nhà hàng tại khu vực Tân Định, Đa Kao cũ.
+                      Nhận thanh lý bàn ghế, đồ dùng quán ăn, thiết bị bếp và nội thất quán tại khu vực Tân Định, Đa Kao cũ.
                     </p>
                   </div>
                   <div className="border border-gray-200 rounded-xl p-5 bg-white shadow-sm hover:border-brand-500 transition-colors">
@@ -682,7 +683,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                       Phường Bến Thành
                     </h3>
                     <p className="text-gray-700 text-base leading-relaxed m-0">
-                      Hỗ trợ thu mua quán ăn, quán nhậu, nhà hàng tại khu vực Bến Thành, Phạm Ngũ Lão và các khu vực liên quan.
+                      Hỗ trợ thu mua quán ăn, quán nhậu, quán bún phở tại khu vực Bến Thành, Phạm Ngũ Lão và các khu vực liên quan.
                     </p>
                   </div>
                   <div className="border border-gray-200 rounded-xl p-5 bg-white shadow-sm hover:border-brand-500 transition-colors">
@@ -691,7 +692,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                       Phường Cầu Ông Lãnh
                     </h3>
                     <p className="text-gray-700 text-base leading-relaxed m-0">
-                      Nhận thanh lý đồ dùng nhà hàng, quán ăn và thiết bị kinh doanh tại khu vực Cô Giang, Cầu Kho, Nguyễn Cư Trinh và các khu vực liên quan.
+                      Nhận thanh lý đồ dùng quán ăn và thiết bị kinh doanh tại khu vực Cô Giang, Cầu Kho, Nguyễn Cư Trinh và các khu vực liên quan.
                     </p>
                   </div>
                 </div>
@@ -825,7 +826,7 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                 {/* LIST 9: VÌ SAO CHỌN TRUNG KIÊN VỚI BADGE VÀNG/XANH */}
                 <ul className="not-prose space-y-3.5 my-6 list-none p-0">
                   {[
-                    { title: 'Thu mua đa dạng hạng mục:', desc: 'Tiếp nhận nhiều loại tài sản từ bàn ghế, thiết bị bếp, đồ inox đến điện lạnh, nội thất và dụng cụ nhà hàng.' },
+                    { title: 'Thu mua đa dạng hạng mục:', desc: 'Tiếp nhận nhiều loại tài sản từ bàn ghế, thiết bị bếp, đồ inox đến điện lạnh, nội thất và dụng cụ quán ăn.' },
                     { title: 'Nhận thanh lý từng món hoặc trọn gói:', desc: 'Khách hàng có thể lựa chọn bán một số thiết bị hoặc thanh lý toàn bộ quán ăn theo nhu cầu.' },
                     { title: 'Hỗ trợ khảo sát và báo giá:', desc: 'Tiếp nhận hình ảnh qua Zalo, tư vấn sơ bộ và sắp xếp khảo sát khi cần thiết.' },
                     { title: 'Hỗ trợ tháo dỡ và vận chuyển:', desc: 'Trao đổi phương án tháo dỡ, bốc xếp và vận chuyển phù hợp với mặt bằng, số lượng tài sản và điều kiện thực tế.' },
@@ -843,6 +844,8 @@ export default function ThanhLyQuanAnTaiQuan1Page() {
                     </li>
                   ))}
                 </ul>
+
+                <DistrictLinks type="quan-an" current="1" />
 
                 {/* H2: Câu Hỏi Thường Gặp Khi Thanh Lý Quán Ăn Tại Quận 1 */}
                 <FAQAccordion

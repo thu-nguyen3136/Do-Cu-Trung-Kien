@@ -3,10 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 
-const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/';
+const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2';
 const pageTitle = 'Thanh Lý Quán Ăn Tại Quận 2 Giá Cao – Thu Mua Tận Nơi';
 const pageDescription = 'Trung Kiên nhận thanh lý quán ăn tại Quận 2 (TP. Thủ Đức), thu mua bàn ghế, thiết bị bếp, đồ inox, tủ đông tủ mát trọn gói giá cao. Khảo sát tận nơi, tháo dỡ nhanh.';
 const pageImage = '/quan-an/thanh-ly-quan-an-1.jpg';
@@ -23,7 +24,7 @@ const schemaData = {
     },
     {
       "@type": "Service",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/#service",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2#service",
       "name": "Dịch vụ thanh lý quán ăn tại Quận 2",
       "serviceType": "Thu mua và thanh lý quán ăn trọn gói",
       "description": "Dịch vụ thu mua bàn ghế, thiết bị bếp công nghiệp, đồ inox, tủ đông, tủ mát, nội thất và dụng cụ quán ăn tại Quận 2 cũ (TP. Thủ Đức), TP.HCM.",
@@ -69,28 +70,28 @@ const schemaData = {
           "availableLanguage": "Vietnamese"
         }
       },
-      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/"
+      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2"
     },
     {
       "@type": "WebPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/#webpage",
-      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2#webpage",
+      "url": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2",
       "name": "Thanh Lý Quán Ăn Tại Quận 2 – Thu Mua Trọn Gói Tận Nơi",
       "description": "Trung Kiên nhận thanh lý quán ăn tại Quận 2, thu mua bàn ghế, thiết bị bếp, đồ inox, tủ đông tủ mát. Khảo sát tận nơi, tháo dỡ và vận chuyển nhanh.",
       "inLanguage": "vi-VN",
       "mainEntity": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/#service"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2#service"
       },
       "publisher": {
         "@id": "https://thumuadocutrungkien.com/#organization"
       },
       "breadcrumb": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/#breadcrumb"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/#breadcrumb",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -108,13 +109,13 @@ const schemaData = {
           "@type": "ListItem",
           "position": 3,
           "name": "Thanh lý quán ăn tại Quận 2",
-          "item": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/"
+          "item": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2/#faq",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-quan-an-tai-quan-2#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -827,6 +828,8 @@ export default function ThanhLyQuanAnTaiQuan2Page() {
                     Liên hệ ngay với Trung Kiên để trao đổi nhu cầu thanh lý và nhận tư vấn theo danh sách tài sản thực tế tại Quận 2!
                   </div>
                 </section>
+
+                <DistrictLinks type="quan-an" current="2" />
 
                 {/* H2: Câu hỏi thường gặp về thanh lý quán ăn tại Quận 2 */}
                 <FAQAccordion

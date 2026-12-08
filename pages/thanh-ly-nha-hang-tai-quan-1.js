@@ -3,10 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 
-const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/';
+const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1';
 const pageTitle = 'Thanh Lý Nhà Hàng Tại Quận 1 – Thu Mua Bếp Âu, Quầy Bar Trọn Gói Giá Cao';
 const pageDescription = 'Chuyên thu mua thanh lý nhà hàng tại Quận 1 giá cao. Tiếp nhận bếp Âu, quầy bar, tủ rượu, bàn ghế fine dining. Tháo dỡ ban đêm, chuẩn tiến độ bàn giao tòa nhà.';
 const pageImage = '/nha-hang/thanh-ly-nha-hang-tphcm.jpg';
@@ -23,7 +24,7 @@ const schemaData = {
     },
     {
       "@type": "Service",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/#service",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1#service",
       "name": "Dịch vụ thanh lý nhà hàng tại Quận 1",
       "serviceType": "Thu mua thanh lý nhà hàng cao cấp trọn gói",
       "description": "Dịch vụ thu mua thiết bị bếp Âu, quầy bar, tủ đông tủ mát Berjaya, bàn ghế sofa nhà hàng cao cấp tại Quận 1, hỗ trợ tháo dỡ ban đêm chuẩn tiến độ tòa nhà.",
@@ -61,28 +62,28 @@ const schemaData = {
           "availableLanguage": "Vietnamese"
         }
       },
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/"
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1"
     },
     {
       "@type": "WebPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/#webpage",
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1#webpage",
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1",
       "name": "Thanh Lý Nhà Hàng Tại Quận 1 – Thu Mua Bếp Âu, Quầy Bar Trọn Gói Giá Cao",
       "description": "Chuyên thu mua thanh lý nhà hàng tại Quận 1 giá cao. Tiếp nhận bếp Âu, quầy bar, tủ rượu, bàn ghế fine dining. Tháo dỡ ban đêm, chuẩn tiến độ bàn giao tòa nhà.",
       "inLanguage": "vi-VN",
       "mainEntity": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/#service"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1#service"
       },
       "publisher": {
         "@id": "https://thumuadocutrungkien.com/#organization"
       },
       "breadcrumb": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/#breadcrumb"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/#breadcrumb",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -100,13 +101,13 @@ const schemaData = {
           "@type": "ListItem",
           "position": 3,
           "name": "Thanh lý nhà hàng tại Quận 1",
-          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/"
+          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1/#faq",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-1#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -644,6 +645,8 @@ export default function ThanhLyNhaHangTaiQuan1Page() {
                     Cam kết định giá trung thực – Tháo dỡ ban đêm an toàn – Thanh toán 100% tiền mặt tức thì!
                   </div>
                 </section>
+
+                <DistrictLinks type="nha-hang" current="1" />
 
                 {/* FAQ ACCORDION */}
                 <FAQAccordion

@@ -3,10 +3,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 import Sidebar from '../components/Sidebar';
 import FAQAccordion from '../components/FAQAccordion';
+import DistrictLinks from '../components/DistrictLinks';
 import PriceTable from '../components/PriceTable';
 import SEOHead from '../components/SEOHead';
 
-const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/';
+const pageUrl = 'https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3';
 const pageTitle = 'Thanh Lý Nhà Hàng Tại Quận 3 – Thu Mua Bàn Ghế Gỗ Thịt, Bếp Cơm Niêu Giá Cao';
 const pageDescription = 'Chuyên thu mua thanh lý nhà hàng tại Quận 3 trọn gói. Định giá cao bàn ghế gỗ gõ đỏ, sồi, bếp cơm niêu, bếp Á hầm xào, điều hòa âm trần. Tháo dỡ chuyên nghiệp tại biệt thự Pháp cổ.';
 const pageImage = '/nha-hang/thanh-ly-nha-hang-tron-goi-7.jpg';
@@ -23,7 +24,7 @@ const schemaData = {
     },
     {
       "@type": "Service",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/#service",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3#service",
       "name": "Dịch vụ thanh lý nhà hàng tại Quận 3",
       "serviceType": "Thu mua thanh lý nhà hàng cơm niêu biệt thự trọn gói",
       "description": "Dịch vụ thu mua nội thất gỗ thịt, lò nướng cơm niêu, bếp Á công nghiệp, thiết bị bếp inox và máy lạnh âm trần tại Quận 3, TP.HCM.",
@@ -57,28 +58,28 @@ const schemaData = {
           "availableLanguage": "Vietnamese"
         }
       },
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/"
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3"
     },
     {
       "@type": "WebPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/#webpage",
-      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3#webpage",
+      "url": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3",
       "name": "Thanh Lý Nhà Hàng Tại Quận 3 – Thu Mua Bàn Ghế Gỗ Thịt, Bếp Cơm Niêu Giá Cao",
       "description": "Chuyên thu mua thanh lý nhà hàng tại Quận 3 trọn gói. Định giá cao bàn ghế gỗ gõ đỏ, sồi, bếp cơm niêu, bếp Á hầm xào, điều hòa âm trần. Tháo dỡ chuyên nghiệp tại biệt thự Pháp cổ.",
       "inLanguage": "vi-VN",
       "mainEntity": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/#service"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3#service"
       },
       "publisher": {
         "@id": "https://thumuadocutrungkien.com/#organization"
       },
       "breadcrumb": {
-        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/#breadcrumb"
+        "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3#breadcrumb"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/#breadcrumb",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -96,13 +97,13 @@ const schemaData = {
           "@type": "ListItem",
           "position": 3,
           "name": "Thanh lý nhà hàng tại Quận 3",
-          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/"
+          "item": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3/#faq",
+      "@id": "https://thumuadocutrungkien.com/thanh-ly-nha-hang-tai-quan-3#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -578,6 +579,8 @@ export default function ThanhLyNhaHangTaiQuan3Page() {
                     </li>
                   ))}
                 </ul>
+
+                <DistrictLinks type="nha-hang" current="3" />
 
                 {/* H2: Câu hỏi thường gặp (FAQ) */}
                 <h2 className="!text-2xl font-bold text-gray-900 border-l-4 border-brand-600 pl-4">
